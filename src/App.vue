@@ -7,9 +7,11 @@ import Footer from "./components/Footer.vue";
 
 <template>
   <Header />
+
   <main>
   <Welcome />
   <Statistics />
   </main>
+  
   <Footer />
 </template>
