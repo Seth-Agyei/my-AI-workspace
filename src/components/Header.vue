@@ -144,7 +144,7 @@
                     </div>
                     <div class="hidden sm:block">
                         <p class="text-white font-semibold whitespace-nowrap">
-                            Bruce Wayne
+                            Man sethoo
                         </p>
                         <p class="text-xs text-slate-400 whitespace-nowrap">
                             Software Developer
