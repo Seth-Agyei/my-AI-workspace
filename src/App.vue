@@ -13,7 +13,10 @@ import ConversationList from "./components/ConversationList.vue"
   <main>
   <Welcome />
   <Statistics />
-  </main>
+  <ToolGrid />
+  <ConversationList />
 
+  </main>
+ 
   <Footer />
 </template>
