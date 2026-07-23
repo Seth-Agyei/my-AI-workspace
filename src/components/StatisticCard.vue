@@ -10,7 +10,12 @@ defineProps<Props>();
 </script>
 
 <template>
-    <div class="rounded-xl shadow-lg p-6 text-white " :class="color">
+    <div class="rounded-xl shadow-lg p-6 text-white
+        hover:bg-gray-500 
+        hover:-translate-x-10 transition 
+        duration-700
+    
+    " :class="color">
         <h3 text-lg font-semibold>
             {{title}}
         </h3>
